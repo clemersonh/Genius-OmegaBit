@@ -1,0 +1,14 @@
+# NOTA GERAL PARA TODA A DOCUMENTAÇÃO DESTE PROJETO
+
+**PROJETO GENIUS (COM FPGA COMO COMPUTADOR)**  
+**17/12/2026**  
+**IFSP – GUARULHOS**  
+**DISCIPLINA: C1AOC**
+
+---
+
+Devido ao curto prazo disponível para o desenvolvimento deste projeto, de aproximadamente dois meses, as informações apresentadas nos documentos foram levantadas com o auxílio de ferramentas de Inteligência Artificial.
+
+Por esse motivo, todos os documentos devem ser revisados e analisados por uma pessoa antes de sua utilização.
+
+**Qualquer informação ou orientação aqui publicada deve ser avaliada criticamente e validada por um ser humano antes de fundamentar qualquer decisão ou ação.**

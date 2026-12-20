@@ -1,0 +1,62 @@
+
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6E22C8
+set_global_assignment -name TOP_LEVEL_ENTITY genius_completo
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name SYSTEMVERILOG_FILE genius_completo.sv
+# Entradas BT1 a BT8 da expansora Genius
+set_location_assignment PIN_38 -to buttons[0]
+set_location_assignment PIN_42 -to buttons[1]
+set_location_assignment PIN_44 -to buttons[2]
+set_location_assignment PIN_49 -to buttons[3]
+set_location_assignment PIN_51 -to buttons[4]
+set_location_assignment PIN_53 -to buttons[5]
+set_location_assignment PIN_55 -to buttons[6]
+set_location_assignment PIN_59 -to buttons[7]
+# Saidas LedG1 a LedG8 da expansora Genius
+set_location_assignment PIN_39 -to ledg[0]
+set_location_assignment PIN_43 -to ledg[1]
+set_location_assignment PIN_46 -to ledg[2]
+set_location_assignment PIN_50 -to ledg[3]
+set_location_assignment PIN_52 -to ledg[4]
+set_location_assignment PIN_54 -to ledg[5]
+set_location_assignment PIN_58 -to ledg[6]
+set_location_assignment PIN_60 -to ledg[7]
+# Padrao eletrico das entradas e saidas
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to buttons[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to buttons[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to buttons[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to buttons[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to buttons[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to buttons[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to buttons[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to buttons[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to ledg[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to ledg[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to ledg[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to ledg[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to ledg[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to ledg[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to ledg[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to ledg[7]
+# Clock de 50 MHz e reset
+set_location_assignment PIN_24 -to clk
+set_location_assignment PIN_88 -to reset_n
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to clk
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to reset_n
+set_global_assignment -name LAST_QUARTUS_VERSION "25.1std.0 Lite Edition"
+set_global_assignment -name SDC_FILE genius_completo.sdc
+set_instance_assignment -name CURRENT_STRENGTH_NEW 2MA -to ledg[0]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 2MA -to ledg[1]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 2MA -to ledg[2]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 2MA -to ledg[3]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 2MA -to ledg[4]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 2MA -to ledg[5]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 2MA -to ledg[6]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 2MA -to ledg[7]
+set_location_assignment PIN_65 -to buzzer
+set_location_assignment PIN_67 -to tone
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to buzzer
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to tone
+set_instance_assignment -name CURRENT_STRENGTH_NEW 2MA -to buzzer
+set_instance_assignment -name CURRENT_STRENGTH_NEW 2MA -to tone
