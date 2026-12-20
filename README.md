@@ -8,5 +8,4 @@ Genius-OmegaBit-REPOSITORIO/docs/artigo/Artigo_Genius_OmegaBit_C1AOC_Clemerson H
 
 ## Veja os Códigos-fonte em:
 
-Genius-OmegaBit-REPOSITORIO/fpga
-Genius-OmegaBit-REPOSITORIO/fpga/Z8086-genius
+Genius-OmegaBit-REPOSITORIO/FPGA
